@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import Envelope from "./Envelope";
-import LoveLetter from "./Loveletter";
+import LoveLetter from "./LoveLetter";
 import "./LoveLetter.css";
 
 export default function App() {
@@ -8,20 +8,20 @@ export default function App() {
   const [isOpened, setIsOpened] = useState(false);
   const [password, setPassword] = useState("");
 
-  const correctPassword = "ourlove"; // CHANGE this to your secret password
+  const correctPassword = "ourlove"; // Set your secret password here
 
   const handleLogin = () => {
     if (password === correctPassword) {
       setIsAuthenticated(true);
     } else {
-      alert("Wrong code ❤️");
+      alert("Wrong password ❤️");
     }
   };
 
   if (!isAuthenticated) {
     return (
       <div className="login">
-        <h2>Enter Our Secret code 💕</h2>
+        <h2>Enter Our Secret Password 💕</h2>
         <input
           type="password"
           value={password}
