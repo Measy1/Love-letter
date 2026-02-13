@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 import Hearts from "./Hearts";
-import "./LoveLetter.css";
+import "./loveletter.css";
 // import music from "./love.mp3"; // optional music
 
 export default function LoveLetter() {

@@ -1,5 +1,5 @@
 import React from "react";
-import "./LoveLetter.css";
+import "./loveletter.css";
 
 export default function Envelope({ onOpen }) {
   return (

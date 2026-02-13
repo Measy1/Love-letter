@@ -1,7 +1,7 @@
 import React, { useState } from "react";
-import Envelope from "./Envelope";
-import LoveLetter from "./LoveLetter";
-import "./LoveLetter.css";
+import Envelope from "./envelope";
+import LoveLetter from "./loveletter";
+import "./loveletter.css";
 
 export default function App() {
   const [isAuthenticated, setIsAuthenticated] = useState(false);
